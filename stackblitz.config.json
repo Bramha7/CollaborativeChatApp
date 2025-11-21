@@ -1,0 +1,11 @@
+{
+  "installDependencies": true,
+  "startCommand": "npm run dev",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "ports": [
+    { "port": 5000, "description": "Backend API" },
+    { "port": 5173, "description": "Frontend" }
+  ]
+}
